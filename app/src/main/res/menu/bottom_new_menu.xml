@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/mpage"
+        android:icon="@drawable/vector_dumbledore"
+        android:iconTint="@color/white"
+        android:title="Косалея " />
+    <item
+        android:id="@+id/boys"
+        android:icon="@drawable/vector_harry"
+        android:iconTint="@color/white"
+        android:title="Волшебники " />
+    <item
+        android:id="@+id/girls"
+        android:icon="@drawable/vector_hermione"
+        android:iconTint="@color/white"
+        android:title="Волшебницы " />
+    <item
+        android:id="@+id/teachers"
+        android:icon="@drawable/vector_mcgonagall"
+        android:iconTint="@color/white"
+        android:title="Другие " />
+
+</menu>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main_spells"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/background_my"
+    tools:context="org.test.wizardlyapp.activities.SpellsActivity">
+
+    <View
+        android:id="@+id/top_view"
+        android:layout_width="match_parent"
+        android:layout_height="140dp"
+        android:background="@drawable/bg_view_list_profile" />
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="-30dp"
+        android:layout_marginBottom="40dp"
+        android:fontFamily="@font/sladosti"
+        android:gravity="center"
+        android:text="Список"
+        android:textColor="@color/Whiteous"
+        android:textSize="95sp" />
+
+    <TextView
+        android:id="@+id/textView2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/textView"
+        android:layout_marginTop="-95dp"
+        android:layout_marginBottom="40dp"
+        android:fontFamily="@font/sladosti"
+        android:gravity="center"
+        android:text="заклинаний"
+        android:textColor="@color/Whiteous"
+        android:textSize="75sp" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerView2"
+        android:layout_width="410dp"
+        android:layout_height="787dp"
+        android:layout_below="@id/textView2"
+        android:layout_marginStart="1dp"
+        android:layout_marginTop="-28dp"
+        android:layout_marginEnd="1dp"
+        android:layout_marginBottom="1dp" />
+
+    <ProgressBar
+        android:id="@+id/progressBar"
+        style="?android:attr/progressBarStyle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:visibility="gone" />
+</RelativeLayout>
+

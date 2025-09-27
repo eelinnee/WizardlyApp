@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="15dp"
+    app:cardCornerRadius="8dp"
+    app:cardElevation="5dp"
+    app:strokeColor="@android:color/transparent"
+    app:cardBackgroundColor="@color/colorPrimary"
+
+    >
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_view_list_profile"
+        android:fadingEdge="horizontal"
+        android:padding="15dp">
+
+        <ImageView
+            android:id="@+id/filmPoster"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            app:layout_constraintDimensionRatio="4:5"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toTopOf="@id/filmTitle"
+            android:scaleType="centerCrop"
+            android:src="@drawable/cedric_diggory"
+            />
+
+        <TextView
+            android:id="@+id/filmTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/idealist_sans"
+            android:text="Name"
+            android:textAlignment="center"
+            android:textColor="@color/SandyTan"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/filmPoster"
+            android:layout_marginTop="-15dp" />
+
+        <TextView
+            android:id="@+id/title_release"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/idealist_sans"
+            android:text="Date of release:"
+            android:textColor="@color/white"
+            android:textSize="12sp"
+            android:textStyle="italic"
+            app:layout_constraintStart_toStartOf="@id/filmSummary"
+            app:layout_constraintTop_toBottomOf="@id/filmTitle"
+            android:layout_marginTop="8dp" />
+
+        <TextView
+            android:id="@+id/filmRelease"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/idealist_sans"
+            android:text="This is film date release"
+            android:textColor="@color/white"
+            android:textSize="12sp"
+            app:layout_constraintStart_toStartOf="@id/title_release"
+            app:layout_constraintTop_toBottomOf="@id/title_release" />
+
+        <TextView
+            android:id="@+id/title_time"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/idealist_sans"
+            android:text="Running time:"
+            android:textColor="@color/white"
+            android:textSize="12sp"
+            android:textStyle="italic"
+            app:layout_constraintStart_toStartOf="@id/filmRelease"
+            app:layout_constraintTop_toBottomOf="@id/filmRelease"
+            android:layout_marginTop="8dp" />
+
+        <TextView
+            android:id="@+id/filmTime"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/idealist_sans"
+            android:text="This is film time"
+            android:textColor="@color/white"
+            android:textSize="12sp"
+            app:layout_constraintStart_toStartOf="@id/title_time"
+            app:layout_constraintTop_toBottomOf="@id/title_time" />
+
+        <TextView
+            android:id="@+id/title_sum"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/idealist_sans"
+            android:text="Summary:"
+            android:textColor="@color/white"
+            android:textSize="12sp"
+            android:textStyle="italic"
+            app:layout_constraintStart_toStartOf="@id/filmTitle"
+            app:layout_constraintTop_toBottomOf="@id/filmTime"
+            android:layout_marginTop="8dp" />
+
+        <TextView
+            android:id="@+id/filmSummary"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/idealist_sans"
+            android:text="This is film description"
+            android:textColor="@color/white"
+            android:textSize="12sp"
+            app:layout_constraintStart_toStartOf="@id/title_sum"
+            app:layout_constraintTop_toBottomOf="@id/title_sum"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</com.google.android.material.card.MaterialCardView>

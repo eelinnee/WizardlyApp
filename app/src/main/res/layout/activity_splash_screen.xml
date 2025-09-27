@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical"
+
+    tools:context="org.test.wizardlyapp.SplashScreen">
+
+    <com.airbnb.lottie.LottieAnimationView
+        android:id="@+id/screen_load"
+        android:layout_width="match_parent"
+        android:layout_height="250dp"
+        android:layout_gravity="center"
+        android:layout_marginTop="235dp"
+        app:lottie_autoPlay="true"
+        app:lottie_cacheComposition="true"
+        app:lottie_loop="true"
+        app:lottie_rawRes="@raw/wizard_load"
+        app:lottie_speed="1"
+
+        />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/idealist_sans"
+        android:text="Алохомора!"
+        android:textAlignment="center"
+        android:textColor="@color/SandyTan"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:gravity="center">
+
+    </TextView>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="300dp"
+        android:layout_marginBottom="5dp"
+        android:baselineAligned="false"
+        android:fontFamily="@font/idealist_sans"
+        android:gravity="bottom"
+        android:text="* Заклинание для открытия всех дверей"
+        android:textColor="@color/warm"
+        android:textSize="15sp"
+        android:textStyle="italic" />
+
+</LinearLayout>
